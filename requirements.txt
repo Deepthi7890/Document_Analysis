@@ -1,0 +1,10 @@
+﻿Flask
+PyPDF2
+openai
+python-dotenv
+nltk
+spacy
+scikit-learn
+transformers
+sentence-transformers
+torch
